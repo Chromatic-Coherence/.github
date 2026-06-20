@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 24" width="192" height="72" fill="none" role="img" aria-label="Chromatic Coherence">
+  <title>Chromatic Coherence — Observed / Unobserved / Zero Point</title>
+  <!-- Observed — filled disc -->
+  <circle cx="10" cy="12" r="7" fill="#F5F5F4"/>
+  <!-- Unobserved — outline ring (muted) -->
+  <circle cx="32" cy="12" r="6.2" fill="none" stroke="#8A8A86" stroke-width="1.6"/>
+  <!-- Zero Point — ring + inner dot -->
+  <circle cx="54" cy="12" r="6.2" fill="none" stroke="#F5F5F4" stroke-width="1.6"/>
+  <circle cx="54" cy="12" r="2.4" fill="#5198F6"/>
+</svg>
