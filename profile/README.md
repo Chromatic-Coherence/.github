@@ -7,48 +7,20 @@
 
 # Chromatic Coherence
 
-**The dark is what is. The light is the medium of observation directed at it.**
+**The story grows with every observation.**
 
-[chromaticcoherence.ai](https://chromaticcoherence.ai) &nbsp;·&nbsp; [API](https://api.chromaticcoherence.ai) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/chromatic-coherence)
+[chromaticcoherence.ai](https://chromaticcoherence.ai)
 
 </div>
 
 ---
 
-We build tools that ground AI reasoning in a structured, three-state reading of a request —
-**Observed · Unobserved · Zero-Point** — encoded as a reversible **colour index**, and measured honestly.
+Someone looks, sees something and writes it down. The next person starts there.
 
-One idea runs through everything we ship: *separate what is true from the medium that observes it, then hold the two
-in coherence.* The science is the dark; the products are the light directed at it; the method keeps us honest.
+- **The Observer Index** keeps what your team has observed, place by place: what has been seen, what is still open,
+  and where to look next. Your assistants read it before they work and return what they found when they finish.
+- **The Global Index** does the same for everyone, for general facts about languages, libraries and the law.
 
-## The family
+Joining is by invitation for now.
 
-| | |
-|---|---|
-| **The Index** | The science and the IP — the canon, the colour encoding, the custody framework, the papers. The root every product reads from. |
-| **Core** | The engine — the ZPI reasoning model, inference routing, a shared design system, and a self-host kit. |
-| **The Platform** | The bond that makes a *family* — membership, API keys, billing, and metering shared across every product. |
-| **Prism** | The routing API that reads a request's three-state structure and returns the grounded invariant. → `api.chromaticcoherence.ai` |
-| **Hue** | A family of small, local models that *read the held dark* and emit the colour — open weights, honest model cards. |
-| **Keel** | The method we work by — pre-registered sprints, honest measurement, perpetual motion — productised as a repo-management system. |
-
-## How we work
-
-Refutation is information. Confirmation is information. Silence is information. The framework gets *stronger* by
-losing on its own canon — so we pre-register what we predict, measure against it, and hold the result whichever way
-it falls.
-
-Everything is published under the **Open Custody Framework** — open access under custody, not capture. You can read
-the dark; you can't quietly rewrite what's true.
-
-## Find us
-
-- **Web** — [chromaticcoherence.ai](https://chromaticcoherence.ai)
-- **API** — [api.chromaticcoherence.ai](https://api.chromaticcoherence.ai) · members' hub at `dev.chromaticcoherence.ai`
-- **Models** — [huggingface.co/chromatic-coherence](https://huggingface.co/chromatic-coherence)
-- **Findings** — the live research, walkable round by round, at [chromaticcoherence.ai/findings](https://chromaticcoherence.ai/findings)
-
-<div align="center">
-<br>
-<sub>◉ &nbsp; The light is the medium of observation directed at the dark. &nbsp; ◉</sub>
-</div>
+Our code is private.
